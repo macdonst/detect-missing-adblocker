@@ -86,7 +86,7 @@ export default class DetectMissingAdBlocker extends CustomElement {
   >
       <div class="ftf-dma-note-content-wrapper">
           <label class="ftf-dma-close-btn">
-              Close
+              Close [X]
               <input id="ftf-dma-close-btn" type="checkbox" role="button">
           </label>
           <div class="ftf-dma-note-header">
